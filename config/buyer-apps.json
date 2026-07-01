@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "max_pages_per_app": 50,
+    "timeout_ms": 30000,
+    "spa_wait_ms": 3000,
+    "viewports": {
+      "desktop": { "width": 1440, "height": 900 },
+      "mobile": { "width": 375, "height": 812, "deviceScaleFactor": 3 }
+    },
+    "claude_api": {
+      "model": "claude-opus-4-7",
+      "max_tokens": 4096,
+      "requests_per_minute": 5
+    }
+  },
+  "apps": [
+    {
+      "name": "Hamara Mall",
+      "url": "https://hamaramall.com",
+      "built_by": "nStore",
+      "seed_paths": [
+        "/",
+        "/deals",
+        "/categories?parent=fashion",
+        "/categories?parent=grocery",
+        "/categories?parent=electronics"
+      ],
+      "location": { "city": "New Delhi", "pincode": "110001" }
+    },
+    {
+      "name": "DigiHaat",
+      "url": "https://digihaat.in/en",
+      "built_by": "Nirmit Bharat",
+      "seed_paths": [
+        "/",
+        "/en/sc/food/pizza",
+        "/en/sc/food/burger",
+        "/en/sc/grocery/atta-dal-rice-oil-masala",
+        "/en/sc/electronics/mobile-phone",
+        "/en/terms-condition"
+      ],
+      "location": { "city": "New Delhi", "pincode": "110001" }
+    }
+  ]
+}

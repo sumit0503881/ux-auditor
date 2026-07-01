@@ -1,0 +1,41 @@
+{
+  "apps": [
+    {
+      "name": "Hamara Mall",
+      "slug": "hamara-mall",
+      "url": "https://hamaramall.com",
+      "built_by": "nStore",
+      "seedPaths": [
+        "/",
+        "/deals",
+        "/categories?parent=fashion",
+        "/categories?parent=grocery",
+        "/categories?parent=electronics"
+      ],
+      "categoryPaths": [
+        "/categories?parent=fashion",
+        "/categories?parent=grocery",
+        "/categories?parent=electronics"
+      ],
+      "searchQueries": ["atta", "shirt", "mobile"],
+      "knownBadPath": "/this-page-does-not-exist-12345",
+      "location": { "city": "New Delhi", "pincode": "110001" }
+    }
+  ],
+  "settings": {
+    "viewports": {
+      "desktop": { "width": 1440, "height": 900 },
+      "mobile": { "width": 375, "height": 812, "deviceScaleFactor": 3 }
+    },
+    "timeouts": {
+      "nav": 45000,
+      "spaWait": 3500,
+      "head": 8000
+    },
+    "throttle4g": {
+      "downloadKbps": 1638,
+      "uploadKbps": 750,
+      "latencyMs": 150
+    }
+  }
+}

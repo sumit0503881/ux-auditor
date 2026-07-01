@@ -1,0 +1,237 @@
+{
+  "app": "Hamara Mall",
+  "url": "https://hamaramall.com",
+  "timestamp": "2026-05-05T16:17:07.705Z",
+  "pages": [
+    {
+      "url": "https://hamaramall.com/",
+      "label": "Homepage",
+      "slug": "1-homepage",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/1-homepage-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/1-homepage-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [
+        {
+          "candidate": {
+            "idx": 0,
+            "x": 80,
+            "y": 68,
+            "w": 1280,
+            "h": 730.453125,
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1775290905980.webp",
+            "imgAlt": "Image",
+            "innerText": "",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/collections/festiveSales",
+          "modalOpened": false,
+          "error": null
+        }
+      ],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/1-homepage-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/1-homepage-mobile-viewport.png"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/deals",
+      "label": "Deals",
+      "slug": "2-deals",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/deals",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/2-deals-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/2-deals-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [
+        {
+          "candidate": {
+            "idx": 0,
+            "x": 80,
+            "y": 68,
+            "w": 1280,
+            "h": 303.78125,
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1775200182831.webp",
+            "imgAlt": "Image",
+            "innerText": "",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/deals",
+          "modalOpened": true,
+          "error": null
+        },
+        {
+          "candidate": {
+            "idx": 1,
+            "x": 80,
+            "y": 371.78125,
+            "w": 1280,
+            "h": 498.34375,
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1775815497759.webp",
+            "imgAlt": "Image",
+            "innerText": "",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/collections/festiveSales",
+          "modalOpened": false,
+          "error": null
+        }
+      ],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/2-deals-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/2-deals-mobile-viewport.png"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=fashion",
+      "label": "Fashion category",
+      "slug": "3-fashion-category",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/categories?parent=fashion",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/3-fashion-category-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/3-fashion-category-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [
+        {
+          "candidate": {
+            "idx": 0,
+            "x": 80,
+            "y": 68,
+            "w": 1280,
+            "h": 375.453125,
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1777008914271.webp",
+            "imgAlt": "Image",
+            "innerText": "",
+            "tag": "DIV"
+          },
+          "clickable": false,
+          "urlAfter": "https://hamaramall.com/categories?parent=fashion",
+          "modalOpened": false,
+          "error": null
+        },
+        {
+          "candidate": {
+            "idx": 1,
+            "x": 80,
+            "y": 443.453125,
+            "w": 1280,
+            "h": 316.25,
+            "imgSrc": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/46c8d68c478a4d7fa7ffa8d6996d6a46/artboard-3-3feb42ab-4f00-4f86-a4b1-f0850625ff4e-1024x1024.jpeg",
+            "imgAlt": "Schiffly Summer Dress Pink",
+            "innerText": "15% off\nSchiffly Summer Dress Pink\n\n₹2124\n\n₹2499\n\nVIEW\n77% off\nClovia Crepe Blue Beach Dresses -\n\n₹4",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/products/SKU100205E6",
+          "modalOpened": false,
+          "error": null
+        }
+      ],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/3-fashion-category-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/3-fashion-category-mobile-viewport.png"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=grocery",
+      "label": "Grocery category",
+      "slug": "4-grocery-category",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/categories?parent=grocery",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/4-grocery-category-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/4-grocery-category-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [
+        {
+          "candidate": {
+            "idx": 0,
+            "x": 80,
+            "y": 68,
+            "w": 1280,
+            "h": 497.328125,
+            "imgSrc": "https://storage.googleapis.com/addble-images-sq/products/XgMbGEEMhBmyEg6iOK99/ScciZvyjE42RCUNw8W3G/front_ScciZvyjE42RCUNw8W3G_900x900.png",
+            "imgAlt": "Organic Sattva Yummy Pops Roasted & Flavoured Makhana (Fox nut) / Lotus Seeds | Rich in Fiber | Healthy and Puffed Snacks ( Mumbai Chat,Indian Spices,Spanish Tomato Flavours) Combo Pack - 75g (25g Pack of 3) - 75 gm",
+            "innerText": "20% off\nOrganic Sattva Yummy Pops Roasted & Flavoured Makhana (Fox nut) / Lotus Seeds | Rich in Fibe",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/products/SKU23FD3C61",
+          "modalOpened": false,
+          "error": null
+        }
+      ],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/4-grocery-category-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/4-grocery-category-mobile-viewport.png"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=electronics",
+      "label": "Electronics category",
+      "slug": "5-electronics-category",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/categories?parent=electronics",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/5-electronics-category-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/5-electronics-category-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [
+        {
+          "candidate": {
+            "idx": 0,
+            "x": 80,
+            "y": 68,
+            "w": 1280,
+            "h": 450.546875,
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1776837765149.webp",
+            "imgAlt": "Image",
+            "innerText": "",
+            "tag": "DIV"
+          },
+          "clickable": true,
+          "urlAfter": "https://hamaramall.com/search?q=powerbank,fan,cooler,grinder,blender&is_deliverable=true&is_stock_avaible=true",
+          "modalOpened": false,
+          "error": null
+        }
+      ],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/5-electronics-category-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/5-electronics-category-mobile-viewport.png"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU23FD3C61",
+      "label": "PDP (Grocery)",
+      "slug": "6-pdp-grocery",
+      "navOk": true,
+      "finalUrl": "https://hamaramall.com/products/SKU23FD3C61",
+      "screenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/6-pdp-grocery-desktop-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/6-pdp-grocery-desktop-viewport.png"
+      },
+      "brokenImages": [],
+      "ctaResults": [],
+      "mobileScreenshots": {
+        "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/6-pdp-grocery-mobile-full.png",
+        "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final-v2/screenshots/6-pdp-grocery-mobile-viewport.png"
+      }
+    }
+  ],
+  "totals": {
+    "brokenImages": 0,
+    "nonClickableCTAs": 1
+  }
+}

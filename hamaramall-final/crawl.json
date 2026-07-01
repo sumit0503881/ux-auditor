@@ -1,0 +1,1985 @@
+{
+  "app": "Hamara Mall",
+  "url": "https://hamaramall.com",
+  "timestamp": "2026-05-04T18:11:05.286Z",
+  "pages": [
+    {
+      "url": "https://hamaramall.com/",
+      "label": "Homepage",
+      "slug": "1-homepage",
+      "desktop": {
+        "url": "https://hamaramall.com/",
+        "finalUrl": "https://hamaramall.com/",
+        "label": "Homepage",
+        "slug": "1-homepage",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/1-homepage-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/1-homepage-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Same-page no-op",
+              "severity": "low",
+              "where": "(unlabeled link)",
+              "details": "<a href=\"/\"> resolves to current URL",
+              "reproduce": "Open https://hamaramall.com/ → click \"unlabeled\" → URL doesn't change"
+            }
+          ],
+          "anchors": 1,
+          "images": 217,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/",
+        "finalUrl": "https://hamaramall.com/",
+        "label": "Homepage",
+        "slug": "1-homepage",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/1-homepage-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/1-homepage-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Same-page no-op",
+              "severity": "low",
+              "where": "(unlabeled link)",
+              "details": "<a href=\"/\"> resolves to current URL",
+              "reproduce": "Open https://hamaramall.com/ → click \"unlabeled\" → URL doesn't change"
+            },
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1774416754160.webp",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"1774416754160.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"PrintCultr Men's Half Sleeve Cotton Spread Collar Shirt  (Red)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118069/320/320/153644836-118069676-1742979251.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153644836-118069676-1742979251.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Alokk Men Regular Fit Self Design Curved Collar Casual Shirt (Pink)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118118/320/320/153658901-118118801-1752563494.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153658901-118118801-1752563494.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"ADISO Men's Lifestyle Shoes White Men's Outdoor Shoes\"",
+              "details": "https://g.sdlcdn.com/imgs/k/y/o/ADISO-Men-s-Lifestyle-Shoes-SDL530044398-1-b676a.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"ADISO-Men-s-Lifestyle-Shoes-SDL530044398-1-b676a.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Lavista Blue Men's Outdoor Shoes\"",
+              "details": "https://g.sdlcdn.com/imgs/k/x/i/Lavista-Blue-Men-s-Outdoor-SDL809255394-1-e1d7f.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Lavista-Blue-Men-s-Outdoor-SDL809255394-1-e1d7f.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Magnolia Orange Men's Lifestyle Shoes\"",
+              "details": "https://g.sdlcdn.com/imgs/k/w/w/Magnolia-Orange-Men-s-Lifestyle-SDL958710476-1-d5074.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Magnolia-Orange-Men-s-Lifestyle-SDL958710476-1-d5074.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Men coloblocked sneakers\"",
+              "details": "https://g.sdlcdn.com/imgs/k/p/m/Men-coloblocked-sneakers-SDL583937240-1-51707.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Men-coloblocked-sneakers-SDL583937240-1-51707.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Bersache Casual Shoes Blue Men's Outdoor\"",
+              "details": "https://g.sdlcdn.com/imgs/k/t/s/Bersache-Casual-Shoes-Blue-Men-SDL834790549-1-d8d76.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Bersache-Casual-Shoes-Blue-Men-SDL834790549-1-d8d76.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Women's Faux Fur Crossbody Bags, Designer Fashion Plush Handbags, Colorful Patchwork Small Tote Bags for Winter\"",
+              "details": "https://prodondcdoc.easypay.co.in/ondc_seller_product/EP_SELLER_FJIUI0LLQV/EP_SELLER_FJIUI0LLQV_IMG_1748671761557.png",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"EP_SELLER_FJIUI0LLQV_IMG_1748671761557.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Women ladies handbag autumn and winter versatile ins fashion wide shoulder\"",
+              "details": "https://prodondcdoc.easypay.co.in/ondc_seller_product/EP_SELLER_FJIUI0LLQV/EP_SELLER_FJIUI0LLQV_IMG_1748673444561.png",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"EP_SELLER_FJIUI0LLQV_IMG_1748673444561.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Multi Functional Portable Drying Rope with 12 Clips and 2 Hooks Travel Clothesline Rope Clothes Hanging Hook Outdoor Indoor Wind-Proof Clothesline (Multicolour)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118079/320/320/153647913-118079536-1742984280.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153647913-118079536-1742984280.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Faucet Storage Racks Adjustable Sink Draining Rack Kitchen Bathroom Soap Holders Shelves, Rustproof Stainless Steel Sink Candy Organizer Towel Holder for Soap, Sponges, Shampoo\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117964/320/320/153606037-117964238-1733211869.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153606037-117964238-1733211869.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"360 Degree Rotating Tie, Belt, Scarf, Purse Hanger Multipurpose Organizer Random Color\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118079/320/320/153647791-118079003-1742984056.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153647791-118079003-1742984056.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Unique Traders Double Door Shoe Rack With Cover (6 + 6 Tier)- Color As Per Stock\"",
+              "details": "https://g.sdlcdn.com/imgs/g/4/c/Unique-Traders-Steel-More-Than-SDL812583328-1-fa888.jpeg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Unique-Traders-Steel-More-Than-SDL812583328-1-fa888.jpeg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Bathfax - Towel Hanger Heavy Triangle 1pcs\"",
+              "details": "https://g.sdlcdn.com/imgs/k/1/3/Bathfax-Towel-Hanger-Heavy-Triangle-SDL834746448-1-396fd.png?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Bathfax-Towel-Hanger-Heavy-Triangle-SDL834746448-1-396fd.png?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Khush Its Amazing Wood Hanging Planter Shelf Plant Hanger Decorative Flower Pot Rack with Rope Home Decor Hanging Planter ( 2 Pot Black Planter)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/116384/320/320/153082089-116384600-1655902370.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153082089-116384600-1655902370.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Khush Its Amazing Wood Hanging Planter Shelf Plant Hanger Decorative Flower Pot Rack with Rope Home Decor Hanging Planter (2 Tier Pot Black)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/116384/320/320/153082110-116384668-1655902612.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153082110-116384668-1655902612.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Khush Its Amazing Wood Hanging Planter Shelf Plant Hanger Decorative Flower Pot Rack with Rope Home Decor Hanging Planter (2 Tier Pot Black)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/116384/320/320/153082100-116384636-1655902499.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153082100-116384636-1655902499.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Sarvatr Acrylic 4 in 1 Multipurpose Bathroom Shelf/Rack/Towel Hanger/Tumbler Holder Acrylic Wall Shelf\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117474/320/320/153387013-117474895-1704250901.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153387013-117474895-1704250901.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Designer Wedding Slip-on Heel Party Wear Sandal for Women\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118117/320/320/153658544-118117658-1752051400.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153658544-118117658-1752051400.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Eastern Club Women Flip Flops Chappals Slides Sandals Stylish Sleeper Women Sliders Footwear Girls Ladies Clogs Daily Use\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117675/320/320/153532917-117675517-1718698348.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153532917-117675517-1718698348.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Big Fox - Pink Women's Flats\"",
+              "details": "https://g.sdlcdn.com/imgs/k/q/0/Big-Fox-Pink-Women-s-SDL026330015-1-956ab.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Big-Fox-Pink-Women-s-SDL026330015-1-956ab.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Shoetopia Ethnic Black Wedges For Girls\"",
+              "details": "https://g.sdlcdn.com/imgs/k/z/t/Shoetopia-Ethnic-Black-Wedges-For-SDL056283625-1-51438.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Shoetopia-Ethnic-Black-Wedges-For-SDL056283625-1-51438.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"JM LOOKS Women's Ruched Strap Heels\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/116613/320/320/153168142-116613171-1664005689.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153168142-116613171-1664005689.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Paduki White Women's Slip On Heels\"",
+              "details": "https://g.sdlcdn.com/imgs/k/2/a/Paduki-Purple-Women-s-Slip-SDL239065844-1-b59c9.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Paduki-Purple-Women-s-Slip-SDL239065844-1-b59c9.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"JASH CREATION - Black Georgette Women's Straight Kurti ( Pack of 1 )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/p/o/JASH-CREATION-Black-Georgette-Women-SDL302097657-1-dc38b.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"JASH-CREATION-Black-Georgette-Women-SDL302097657-1-dc38b.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"KALAVRITTA Pack of 2 Cotton Blend Printed Straight Women's Kurti - ( Multicolor )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/3/e/KALAVRITTA-Pack-of-2-Cotton-SDL167870087-1-16264.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"KALAVRITTA-Pack-of-2-Cotton-SDL167870087-1-16264.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"JASH CREATION - Black Georgette Women's Straight Kurti ( Pack of 1 )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/p/o/JASH-CREATION-Black-Georgette-Women-SDL494398470-1-d5c95.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"JASH-CREATION-Black-Georgette-Women-SDL494398470-1-d5c95.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"QPEEZ - Blue Rayon Women's Straight Kurti ( Pack of 1 )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/m/l/QPEEZ-Blue-Rayon-Women-s-SDL346554463-1-06dd6.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"QPEEZ-Blue-Rayon-Women-s-SDL346554463-1-06dd6.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Pistaa Black Cotton A-line Kurti\"",
+              "details": "https://g.sdlcdn.com/imgs/j/s/2/Sherine-Black-Cotton-A-line-SDL376482606-1-2394d.jpeg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Sherine-Black-Cotton-A-line-SDL376482606-1-2394d.jpeg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Shagun Multicolor Cotton Front Slit Kurti\"",
+              "details": "https://g.sdlcdn.com/imgs/i/0/e/Shagun-Multicoloured-Cotton-Front-Slit-SDL691331828-1-e75b5.jpeg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Shagun-Multicoloured-Cotton-Front-Slit-SDL691331828-1-e75b5.jpeg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Shagun Multicolor Cotton Front Slit Kurti\"",
+              "details": "https://g.sdlcdn.com/imgs/i/6/u/Shagun-Multicoloured-Cotton-Front-Slit-SDL982950894-1-bfb4a.jpeg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Shagun-Multicoloured-Cotton-Front-Slit-SDL982950894-1-bfb4a.jpeg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Kbz Pink Rayon Straight Kurti - Single\"",
+              "details": "https://g.sdlcdn.com/imgs/k/d/u/Kbz-Pink-Rayon-Straight-Kurti-SDL738331774-1-ade21.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Kbz-Pink-Rayon-Straight-Kurti-SDL738331774-1-ade21.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Stylum - Turquoise Rayon Women's Front Slit Kurti ( Pack of 1 )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/g/8/Stylum-Turquoise-Rayon-Women-s-SDL956549872-1-b645e.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Stylum-Turquoise-Rayon-Women-s-SDL956549872-1-b645e.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Rudrakriti Women Crepe Ethnic Dress ( Pink )\"",
+              "details": "https://g.sdlcdn.com/imgs/k/d/n/Rudrakriti-Poly-Crepe-Yellow-A-SDL903837897-1-8cd87.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"Rudrakriti-Poly-Crepe-Yellow-A-SDL903837897-1-8cd87.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Women Chikan Embroidery Straight Kurta\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117475/320/320/153474489-117475949-1704278575.jpg",
+              "reproduce": "Open https://hamaramall.com/ → DevTools Network tab → reload → filter by \"153474489-117475949-1704278575.jpg\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 240,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/deals",
+      "label": "Deals",
+      "slug": "2-deals",
+      "desktop": {
+        "url": "https://hamaramall.com/deals",
+        "finalUrl": "https://hamaramall.com/deals",
+        "label": "Deals",
+        "slug": "2-deals",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/2-deals-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/2-deals-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773921687617.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1773921687617.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"PrintCultr Solid Men Polo Neck Polyester Blue T-Shirt\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118113/320/320/153657542-118113962-1750683555.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153657542-118113962-1750683555.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Alokk Mens Regular Fit Solid Shirt  Dark Blue, Curved Collar, Casual Wear\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118118/320/320/153658911-118118858-1752563646.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153658911-118118858-1752563646.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"PrintCultr Men Kurta and Pyjama Set (Grey)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118039/320/320/153637861-118039275-1738671279.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153637861-118039275-1738671279.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Leaf Shape Soap Box Self Draining Bathroom Soap Holder\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117187/320/320/153386327-117187481-1685512889.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153386327-117187481-1685512889.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775647741052.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775647741052.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776242725476.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776242725476.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775800519506.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775800519506.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648495263.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648495263.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648541466.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648541466.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776243091172.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776243091172.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648687751.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648687751.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648743656.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648743656.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648863358.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648863358.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648934683.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648934683.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648965849.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648965849.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648996359.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648996359.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776922681259.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776922681259.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776922802327.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776922802327.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775120741031.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775120741031.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775120906523.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775120906523.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775121083851.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775121083851.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775121351039.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775121351039.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767689855345.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767689855345.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767690180645.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767690180645.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767690303362.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767690303362.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767690500646.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767690500646.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767690615056.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767690615056.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767691036534.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767691036534.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767691165341.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767691165341.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767691338764.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767691338764.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1767691492355.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1767691492355.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 345,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/deals",
+        "finalUrl": "https://hamaramall.com/deals",
+        "label": "Deals",
+        "slug": "2-deals",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/2-deals-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/2-deals-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773921697556.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1773921697556.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Organic Sattva Black Pepper & Himalayan Salt Makhana - 25 gm\"",
+              "details": "https://storage.googleapis.com/addble-images-sq/products/XgMbGEEMhBmyEg6iOK99/fljFPP0HLiT1z7wC3FCe/front_fljFPP0HLiT1z7wC3FCe_900x900.png",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"front_fljFPP0HLiT1z7wC3FCe_900x900.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Adidas Mens Sports Ankle Length Cotton Blend Socks (1 Box with 3 Pair)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/5128/320/320/350157-5128270-1761807400.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"350157-5128270-1761807400.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Globus Naturals Kumkumadi Ayurvedic Skin Lightening Face Cream Chemical & Paraben Free, For All Skin Types (50gm)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117523/320/320/153489795-117523509-1707285887.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153489795-117523509-1707285887.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Globus Naturals Charcoal Face Wash 100 gm\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117057/320/320/153346217-117057537-1693556480.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153346217-117057537-1693556480.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Aloo Lachha Namkeen - 100 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/7636a83952544f7ab5816e5336af46b3/Product1-482807.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-482807.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"(Pack of 3) Round Roti Cloth Wrap Set, Chapati Fresh Cover\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118438/320/320/153724864-118438012-1773145945.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153724864-118438012-1773145945.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"BUY 1 GET 1 - Color Cupid Forever Love Matte Liquid Lipstick - Pink Potion - 4.1 g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/61a289d439934ce485e0d2950c99e2d1/product/a2dab2a4fae9463aa76938836f88b4d3/Product1-301175.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-301175.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Yuthika Naturals Hand Wash (200ml) Lemon - Complete Protection pH Balanced Formula\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118132/320/320/153662334-118132274-1773847293.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153662334-118132274-1773847293.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Mexican Shots  Khakhra | 200 G\"",
+              "details": "https://prodondcdoc.easypay.co.in/ondc_seller_product/EP_SELLER_EXCOEGK2KQ/EP_SELLER_EXCOEGK2KQ_IMG_1772546822813.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"EP_SELLER_EXCOEGK2KQ_IMG_1772546822813.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"PrintCultr Solid Men Polo Neck Polyester Blue T-Shirt\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118113/320/320/153657542-118113962-1750683555.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153657542-118113962-1750683555.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Alokk Mens Regular Fit Solid Shirt  Dark Blue, Curved Collar, Casual Wear\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118118/320/320/153658911-118118858-1752563646.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153658911-118118858-1752563646.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"PrintCultr Men Kurta and Pyjama Set (Grey)\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/118039/320/320/153637861-118039275-1738671279.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153637861-118039275-1738671279.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Leaf Shape Soap Box Self Draining Bathroom Soap Holder\"",
+              "details": "https://images2.shopclues.com/images1/thumbnails/117187/320/320/153386327-117187481-1685512889.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"153386327-117187481-1685512889.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776421677309.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776421677309.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775647741052.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775647741052.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776242725476.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776242725476.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775800519506.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775800519506.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648495263.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648495263.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648541466.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648541466.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776243091172.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776243091172.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648687751.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648687751.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648743656.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648743656.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648863358.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648863358.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648934683.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648934683.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648965849.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648965849.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775648996359.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775648996359.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776922681259.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776922681259.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776922802327.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776922802327.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776922901455.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1776922901455.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Envy (Vibe + Exude) Deodorant Spray For Men (Pack of 2) - 165ml Each\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/66ca50f7727344168c281ee708512d5b/product/a4d63eb924564f2092c042d9c1d30b77/Product1-928551.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-928551.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"WOW Shea Butter Deep Moisture Cold Cream - 100 ml\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/1ec3ee5d9ca84e359639818e49257131/product/be6cd67629ae47c7bd5ecd4cc8c1fa2a/Product1-354177.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-354177.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"WOW Vitamin C & Niacinamide Brightening Face Serum - 10 ml - Clearance sale\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/1ec3ee5d9ca84e359639818e49257131/product/8e304ee4a19348eb8f8bf8c05769f727/Product1-196265.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-196265.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"DENVER VIP Rush Natural Spray Perfume, Premium & Long Lasting, Eau de Parfum - 30 ml  (For Men)\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/93334845c9154deb84b748ba769d84d9/product/4f75b7e0585e4fcbace599cb9bfaab0c/Product1-209023.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product1-209023.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium Afghani Seedless Black Raisins 250g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/55ba9054b0a04f90a4771e3fc019d793/Product0279857.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product0279857.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium Raw Authentic Chia Seeds 200g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/8bef09ddc39f4bcea75f544ff0ce4d02/Product0933512.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product0933512.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium International Trail Mix 200g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/28cb5abee42c4b4dbe411fc5b415e5aa/Product0391380.jpeg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Product0391380.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775651633170.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775651633170.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775651678992.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775651678992.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1775651723767.webp",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1775651723767.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Plastic Kitchen Corner Shelf with Tray Holder Multipurpose Kitchen Sink Organizer Tool for Dish Wash\"",
+              "details": "https://g.sdlcdn.com/imgs/j/k/j/Plastic-Kitchen-Corner-Shelf-with-SDL248776630-1-09190.jpg?trim=10&w=850&h=995&sharp=7",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"Plastic-Kitchen-Corner-Shelf-with-SDL248776630-1-09190.jpg?trim=10&w=850&h=995&sharp=7\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Jenefy Electric Vegetable Chopper for Kitchen 275 Watts Copper Motor 500 ml Bowl For Chop Mince Puree & Whisk 4 Bi Level Stainless steel Blade for Chopping Vegetable and Fruits Black\"",
+              "details": "https://udyamwell.s3.amazonaws.com/1738749360358-compressed_image2214304542305824175.png",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1738749360358-compressed_image2214304542305824175.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Keval Stainless Steel Lemon Squeezer Citrus Juicer Hand Press Heavy Duty Manual Squeeze Juice Extractor Dishwasher Safe Modern Kitchen Tool for Nimbu Shikanji\"",
+              "details": "https://nstoreassets.s3.amazonaws.com/26964/KSLSCJ/KSLSCJ_122zqjhuyfltj1663q.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"KSLSCJ_122zqjhuyfltj1663q.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Pure Cow Ghee\"",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/671cb1dec1500b0109249f9e/ghee-front-1024x1024.png",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"ghee-front-1024x1024.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Wheat Flour 1 Kg\"",
+              "details": "https://in-maa-1.linodeobjects.com/sqc-bucket/production/stores/1006/products/43/thumbnail_image/1753445472802-0d535591-ec7c-4b16-86b1-709da7ce2b6a.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1753445472802-0d535591-ec7c-4b16-86b1-709da7ce2b6a.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Millets Paradise Ragi Laddoo - Made with Pure Ghee & Jaggery\"",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/68400528b6fc9d90332d0ffc/1b-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"1b-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"country sugar peanut ball soft\"",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/64ba6c48980440bf43e8c927/n-peanut-soft-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"n-peanut-soft-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Instant Maa Ladoo ReadyMix - 250g\"",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65689f10ace49137c16a328d/instant-maa-ladoo-readymix-250g-575998-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"instant-maa-ladoo-readymix-250g-575998-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Instant Semiya Payasam ReadyMix\"",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65689faca71f4f4ac57884a9/instant-semiya-payasam-readymix-434258-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/deals → DevTools Network tab → reload → filter by \"instant-semiya-payasam-readymix-434258-1024x1024.jpg\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 367,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=fashion",
+      "label": "Fashion category",
+      "slug": "3-fashion-category",
+      "desktop": {
+        "url": "https://hamaramall.com/categories?parent=fashion",
+        "finalUrl": "https://hamaramall.com/categories?parent=fashion",
+        "label": "Fashion category",
+        "slug": "3-fashion-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/3-fashion-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/3-fashion-category-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [],
+          "anchors": 1,
+          "images": 107,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/categories?parent=fashion",
+        "finalUrl": "https://hamaramall.com/categories?parent=fashion",
+        "label": "Fashion category",
+        "slug": "3-fashion-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/3-fashion-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/3-fashion-category-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=fashion → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1777010285442.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=fashion → DevTools Network tab → reload → filter by \"1777010285442.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1777010362117.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=fashion → DevTools Network tab → reload → filter by \"1777010362117.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 107,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=grocery",
+      "label": "Grocery category",
+      "slug": "4-grocery-category",
+      "desktop": {
+        "url": "https://hamaramall.com/categories?parent=grocery",
+        "finalUrl": "https://hamaramall.com/categories?parent=grocery",
+        "label": "Grocery category",
+        "slug": "4-grocery-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/4-grocery-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/4-grocery-category-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786298630.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786298630.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786392944.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786392944.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786470725.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786470725.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776243785291.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1776243785291.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773401112387.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1773401112387.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773401486473.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1773401486473.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786648029.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786648029.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787209144.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787209144.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787539956.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787539956.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787752453.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787752453.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Rasgulla Tin Sweets - 1 Kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/5a8e51a4f4a54f65b2031cd76d81d259/Product1-925925.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-925925.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Mathri Mathri - 200 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/6a4fab853ec84cc98d7fea8850d8c489/Product1-939844.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-939844.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Agra Taj Petha Packed Sweets - 350 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/c3e35e2f15a84f2dab9332ea8b04a677/Product1-925692.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-925692.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Moong Dal Namkeen - 1 kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/b4b6c4067ce349fea7de95a9decf5b3f/Product1-876029.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-876029.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Dry Fruit Ladoo Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/45b39b0d49554d87988b5f7596ec035f/Product1-960143.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-960143.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Doda Burfi  - 350 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/fbfc234cc40d4043b2c888e0d72e34e7/Product0791084.png",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product0791084.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Orange Burfee Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/124f60b791a94d78b762063e08e4c133/Product1-320212.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-320212.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Rajbhog Tin Sweets - 1 Kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/0d6e0ac62b4a4479ba37d6288959fef8/Product1-286481.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-286481.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Moong Burfee (No Added Sugar) Sugar Free  - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/1b3bdb9577f44894a2f47c0fccf04bcb/Product1-158580.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-158580.jpeg\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 205,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/categories?parent=grocery",
+        "finalUrl": "https://hamaramall.com/categories?parent=grocery",
+        "label": "Grocery category",
+        "slug": "4-grocery-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/4-grocery-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/4-grocery-category-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776687293431.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1776687293431.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786298630.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786298630.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786392944.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786392944.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786470725.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786470725.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776243785291.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1776243785291.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773401112387.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1773401112387.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1773401486473.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1773401486473.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772786648029.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772786648029.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787209144.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787209144.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787539956.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787539956.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1772787752453.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1772787752453.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776244309471.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"1776244309471.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Mango Halwa Packed Sweets - 200 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/75e8933df42445f2899e8e90c6cc1a6c/Product1-924960.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-924960.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Kaju Katli Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/3c089429f0a1485e9fcf11a7c4119bbd/Product1-795245.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-795245.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's All In One Namkeen - 1 kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/e6588a7af07849ebbbe9801ec242613b/Product1-495424.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-495424.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram Desi Ghee - 500 ml - Carton/Pouch - Pack of 2\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/28b3b011067d4822b04a78922f85cdf1/Product1-109948.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-109948.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Nagpur Fruit Cookies - 250 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/8281d34880d142eb9e8c18e349b3657b/Product1-165517.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-165517.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Soan Cake Packed Sweets - 200 Gm - Pack of 2\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/c5554b36edb04e4ca8995f4a53d69c64/Product1-200884.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-200884.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Bhujia Sev Jar Namkeen - 600gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/387ecc9edf524742ae984a6fffcd2655/Product1-473752.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-473752.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Mini Kaju Katli Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/4a83574ea3004c67846a16068f1734d8/Product1-902302.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-902302.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's All In One Namkeen - 400 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/71c64db9014944c3ad54b84e59e6281a/Product1-232438.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-232438.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Sesame Chikki Bar Packed Sweets - 480 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/95b185de095043aaa80ca3fdbadf2581/Product1-624057.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-624057.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Kaju Roll Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/caad8390b06448819e80f0e557aff04f/Product1-355412.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-355412.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Khajur Dryfruit Burfee Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/6c44881bd8f04866807731bd790b24e3/Product1-484582.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-484582.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Dodha Burfee Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/f4875032b7ee47f0a2e14efdab35a496/Product1-985632.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-985632.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Soan Papdi (Desi Ghee) Packed Sweets - 500 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/f1616812b937426eb50c1459eb6793d6/Product1-948742.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-948742.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Rasgulla Tin Sweets - 1 Kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/5a8e51a4f4a54f65b2031cd76d81d259/Product1-925925.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-925925.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Mathri Mathri - 200 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/6a4fab853ec84cc98d7fea8850d8c489/Product1-939844.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-939844.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Agra Taj Petha Packed Sweets - 350 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/c3e35e2f15a84f2dab9332ea8b04a677/Product1-925692.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-925692.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Moong Dal Namkeen - 1 kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/b4b6c4067ce349fea7de95a9decf5b3f/Product1-876029.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-876029.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Dry Fruit Ladoo Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/45b39b0d49554d87988b5f7596ec035f/Product1-960143.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-960143.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Doda Burfi  - 350 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/fbfc234cc40d4043b2c888e0d72e34e7/Product0791084.png",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product0791084.png\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Orange Burfee Packed Sweets - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/124f60b791a94d78b762063e08e4c133/Product1-320212.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-320212.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Rajbhog Tin Sweets - 1 Kg\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/0d6e0ac62b4a4479ba37d6288959fef8/Product1-286481.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-286481.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Moong Burfee (No Added Sugar) Sugar Free  - 250 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/1b3bdb9577f44894a2f47c0fccf04bcb/Product1-158580.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-158580.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium International Healthy Nutmix  200g - 7 Super Foods Combined- Almonds, Cashews, Blue Berries,  Black Current, Pumpkin & Sunflower Seeds\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/fbd4585a809f47a39c44211d622baa1b/Product1-119109.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-119109.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium Roasted & Salted Jumbo Californian Pistachios 200g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/f2bbe5782cae480ab14e3d6eface4e82/Product03743.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product03743.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium Pumpkin Seeds, All Natural 200g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/e8817d75d7e24ab69332bcea4f79faea/Product1-312953.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-312953.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Essentials Golden Royal Zahidi Dates 500g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/cd4a4e84bba64afbaff0bef723248131/Product0213171.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product0213171.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Premium Afghani Seedless Black Raisins 250g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/55ba9054b0a04f90a4771e3fc019d793/Product0279857.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product0279857.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Happilo Essentials Classic Sultan Seedless Dates 500g\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/064239877fa74444a9732a7532cfa67f/product/6264f09bd6b74d52bf715a873a5cafaf/Product0532889.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product0532889.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Nagpur Fruit Cookies - 250 gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/8281d34880d142eb9e8c18e349b3657b/Product1-165517.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-165517.jpeg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Haldiram's Badam Halwa Packed Sweets - 200 Gm\"",
+              "details": "https://storage.googleapis.com/bo3151920215/business/7b04f9192ce34ed6bb67b30904d16049/product/0a5a4a31a16546d99191a380f4b7646d/Product1-636031.jpeg",
+              "reproduce": "Open https://hamaramall.com/categories?parent=grocery → DevTools Network tab → reload → filter by \"Product1-636031.jpeg\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 205,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=electronics",
+      "label": "Electronics category",
+      "slug": "5-electronics-category",
+      "desktop": {
+        "url": "https://hamaramall.com/categories?parent=electronics",
+        "finalUrl": "https://hamaramall.com/categories?parent=electronics",
+        "label": "Electronics category",
+        "slug": "5-electronics-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/5-electronics-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/5-electronics-category-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=electronics → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Carousel image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776855176955.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=electronics → DevTools Network tab → reload → filter by \"1776855176955.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 99,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/categories?parent=electronics",
+        "finalUrl": "https://hamaramall.com/categories?parent=electronics",
+        "label": "Electronics category",
+        "slug": "5-electronics-category",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/5-electronics-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/5-electronics-category-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=electronics → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "Image alt: \"Image\"",
+              "details": "https://cdn.nlincs.io/mall4all/1776839109722.webp",
+              "reproduce": "Open https://hamaramall.com/categories?parent=electronics → DevTools Network tab → reload → filter by \"1776839109722.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 1,
+          "images": 99,
+          "internalUrls": 1,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU6EF34110",
+      "label": "PDP (Fashion)",
+      "slug": "6-pdp-fashion-6",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKU6EF34110",
+        "finalUrl": "https://hamaramall.com/products/SKU6EF34110",
+        "label": "PDP (Fashion)",
+        "slug": "6-pdp-fashion-6",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/6-pdp-fashion-6-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/6-pdp-fashion-6-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU6EF34110 → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 32,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKU6EF34110",
+        "finalUrl": "https://hamaramall.com/products/SKU6EF34110",
+        "label": "PDP (Fashion)",
+        "slug": "6-pdp-fashion-6",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/6-pdp-fashion-6-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/6-pdp-fashion-6-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU6EF34110 → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 43,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU6EF34110",
+      "label": "PDP (Fashion)",
+      "slug": "7-pdp-fashion-7",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKU6EF34110",
+        "finalUrl": "https://hamaramall.com/products/SKU6EF34110",
+        "label": "PDP (Fashion)",
+        "slug": "7-pdp-fashion-7",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/7-pdp-fashion-7-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/7-pdp-fashion-7-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU6EF34110 → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 32,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKU6EF34110",
+        "finalUrl": "https://hamaramall.com/products/SKU6EF34110",
+        "label": "PDP (Fashion)",
+        "slug": "7-pdp-fashion-7",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/7-pdp-fashion-7-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/7-pdp-fashion-7-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU6EF34110 → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 43,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU23FD3C61",
+      "label": "PDP (Grocery)",
+      "slug": "8-pdp-grocery-8",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKU23FD3C61",
+        "finalUrl": "https://hamaramall.com/products/SKU23FD3C61",
+        "label": "PDP (Grocery)",
+        "slug": "8-pdp-grocery-8",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/8-pdp-grocery-8-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/8-pdp-grocery-8-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU23FD3C61 → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 31,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKU23FD3C61",
+        "finalUrl": "https://hamaramall.com/products/SKU23FD3C61",
+        "label": "PDP (Grocery)",
+        "slug": "8-pdp-grocery-8",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/8-pdp-grocery-8-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/8-pdp-grocery-8-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU23FD3C61 → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 34,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKUA3BA2D2E",
+      "label": "PDP (Grocery)",
+      "slug": "9-pdp-grocery-9",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKUA3BA2D2E",
+        "finalUrl": "https://hamaramall.com/products/SKUA3BA2D2E",
+        "label": "PDP (Grocery)",
+        "slug": "9-pdp-grocery-9",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/9-pdp-grocery-9-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/9-pdp-grocery-9-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 36,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKUA3BA2D2E",
+        "finalUrl": "https://hamaramall.com/products/SKUA3BA2D2E",
+        "label": "PDP (Grocery)",
+        "slug": "9-pdp-grocery-9",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/9-pdp-grocery-9-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/9-pdp-grocery-9-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "(no alt)",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65c324769f35bc7ff605c648/31zoye35-wl-_sl1150_-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"31zoye35-wl-_sl1150_-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "(no alt)",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65c324568904c59dc13d0d37/61mzfeizxdl-_sl1150_-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"61mzfeizxdl-_sl1150_-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "(no alt)",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65c3246d8904c59dc13d104d/61-bx7mujkl-_sl1150_-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"61-bx7mujkl-_sl1150_-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "(no alt)",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65c3247062b5a38059f8efeb/716g4ryvykl-_sl1500_-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"716g4ryvykl-_sl1500_-1024x1024.jpg\" → status will be 4xx/5xx"
+            },
+            {
+              "type": "Broken image",
+              "severity": "high",
+              "where": "(no alt)",
+              "details": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/65c324769f35bc7ff605c648/31zoye35-wl-_sl1150_-1024x1024.jpg",
+              "reproduce": "Open https://hamaramall.com/products/SKUA3BA2D2E → DevTools Network tab → reload → filter by \"31zoye35-wl-_sl1150_-1024x1024.jpg\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 47,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU1D6B3E57",
+      "label": "PDP (Electronics)",
+      "slug": "10-pdp-electronics-10",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKU1D6B3E57",
+        "finalUrl": "https://hamaramall.com/products/SKU1D6B3E57",
+        "label": "PDP (Electronics)",
+        "slug": "10-pdp-electronics-10",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/10-pdp-electronics-10-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/10-pdp-electronics-10-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU1D6B3E57 → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 33,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKU1D6B3E57",
+        "finalUrl": "https://hamaramall.com/products/SKU1D6B3E57",
+        "label": "PDP (Electronics)",
+        "slug": "10-pdp-electronics-10",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/10-pdp-electronics-10-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/10-pdp-electronics-10-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU1D6B3E57 → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 35,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU1D6B3E57",
+      "label": "PDP (Electronics)",
+      "slug": "11-pdp-electronics-11",
+      "desktop": {
+        "url": "https://hamaramall.com/products/SKU1D6B3E57",
+        "finalUrl": "https://hamaramall.com/products/SKU1D6B3E57",
+        "label": "PDP (Electronics)",
+        "slug": "11-pdp-electronics-11",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/11-pdp-electronics-11-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/11-pdp-electronics-11-desktop-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1763115402487.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU1D6B3E57 → DevTools Network tab → reload → filter by \"1763115402487.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 33,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "desktop"
+      },
+      "mobile": {
+        "url": "https://hamaramall.com/products/SKU1D6B3E57",
+        "finalUrl": "https://hamaramall.com/products/SKU1D6B3E57",
+        "label": "PDP (Electronics)",
+        "slug": "11-pdp-electronics-11",
+        "navOk": true,
+        "navError": null,
+        "screenshots": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/11-pdp-electronics-11-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/hamaramall-final/screenshots/11-pdp-electronics-11-mobile-viewport.png"
+        },
+        "audit": {
+          "findings": [
+            {
+              "type": "Broken image",
+              "severity": "medium",
+              "where": "Image alt: \"Profile icon\"",
+              "details": "https://cdn.nlincs.io/mall4all/1765200346367.webp",
+              "reproduce": "Open https://hamaramall.com/products/SKU1D6B3E57 → DevTools Network tab → reload → filter by \"1765200346367.webp\" → status will be 4xx/5xx"
+            }
+          ],
+          "anchors": 2,
+          "images": 35,
+          "internalUrls": 2,
+          "externalUrls": 0
+        },
+        "viewport": "mobile"
+      }
+    }
+  ],
+  "summary": {
+    "totalPages": 11,
+    "totalBrokenFindings": 61,
+    "byType": {
+      "Same-page no-op": 1,
+      "Broken image": 60
+    },
+    "bySeverity": {
+      "low": 1,
+      "medium": 9,
+      "high": 51
+    }
+  }
+}

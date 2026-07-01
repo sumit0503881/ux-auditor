@@ -1,0 +1,27 @@
+{
+  "name": "ondc-buyer-app-auditor",
+  "version": "0.1.0",
+  "description": "Self-hosted auditor for ONDC Buyer Apps. Combines Playwright-based technical audits (broken links, console errors, accessibility, performance, SEO) with Claude Vision-based PM analysis (offer visibility, card design, navigation, trust signals).",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ondc-auditor": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "audit:hamaramall": "node src/index.js --url https://hamaramall.com --name \"Hamara Mall\" --max-pages 10",
+    "audit:digihaat": "node src/index.js --url https://digihaat.in/en --name \"DigiHaat\" --max-pages 10",
+    "audit:all": "node src/index.js --config config/buyer-apps.json"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@axe-core/playwright": "^4.10.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0",
+    "playwright": "^1.48.0"
+  }
+}

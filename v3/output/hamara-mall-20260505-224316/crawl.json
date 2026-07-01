@@ -1,0 +1,464 @@
+{
+  "app": {
+    "name": "Hamara Mall",
+    "slug": "hamara-mall",
+    "url": "https://hamaramall.com",
+    "built_by": "nStore",
+    "seedPaths": [
+      "/",
+      "/deals",
+      "/categories?parent=fashion",
+      "/categories?parent=grocery",
+      "/categories?parent=electronics"
+    ],
+    "categoryPaths": [
+      "/categories?parent=fashion",
+      "/categories?parent=grocery",
+      "/categories?parent=electronics"
+    ],
+    "searchQueries": [
+      "atta",
+      "shirt",
+      "mobile"
+    ],
+    "knownBadPath": "/this-page-does-not-exist-12345",
+    "location": {
+      "city": "New Delhi",
+      "pincode": "110001"
+    }
+  },
+  "timestamp": "2026-05-05T17:22:38.514Z",
+  "throttled": false,
+  "pages": [
+    {
+      "url": "https://hamaramall.com/",
+      "label": "Homepage",
+      "slug": "1-homepage",
+      "navOk": true,
+      "perf": {
+        "loadTime": 868.5,
+        "domContentLoaded": 868.3000000119209,
+        "fcp": 856,
+        "lcp": 2028,
+        "cls": 1.132864111796982,
+        "tbt": 962,
+        "longTasks": 1,
+        "transferKB": 154,
+        "resourceCount": 250
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/1-homepage-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/1-homepage-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/1-homepage-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/1-homepage-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "perf-cls-high",
+          "severity": "high",
+          "title": "Severe layout shift (CLS 1.13)",
+          "pageUrl": "https://hamaramall.com/",
+          "whatBroken": "As the page loads, content jumps around significantly (CLS 1.13, 11.3× the Google \"good\" threshold of 0.1). Customers misclick because elements move under their cursor/finger.",
+          "howToVerify": "Open https://hamaramall.com/. Watch the page during the first 2 seconds — content jumps as ads, images, or banners load in.",
+          "whyItMatters": "Layout shift causes mistaps. Mistapping \"Add to Cart\" while meaning to click \"View\" is a real and measurable conversion-loss path.",
+          "techDetails": {
+            "cls": 1.132864111796982,
+            "suggestedFix": "Reserve space for images and ads (set width/height attributes). Avoid inserting content above existing content. Preload web fonts."
+          }
+        },
+        {
+          "kind": "perf-tbt-high",
+          "severity": "medium",
+          "title": "Page is laggy to interact with (TBT 962ms)",
+          "pageUrl": "https://hamaramall.com/",
+          "whatBroken": "The page's main thread is blocked for 962ms during load by long JavaScript tasks. Tap/click is unresponsive during this period.",
+          "howToVerify": "Open https://hamaramall.com/. Try to tap/click immediately after the page appears. There is a noticeable delay before clicks register.",
+          "whyItMatters": "Customers who tap on an unresponsive page often double-tap or give up. This is a leading cause of bounce on first visit.",
+          "techDetails": {
+            "tbt": 962,
+            "longTasks": 1,
+            "suggestedFix": "Audit JS bundles. Defer/async non-critical scripts. Code-split routes. Avoid heavy synchronous work during page load."
+          }
+        },
+        {
+          "kind": "search-input-missing",
+          "severity": "high",
+          "title": "No search input visible on the homepage",
+          "pageUrl": "https://hamaramall.com/",
+          "whatBroken": "We could not find any search input field on the homepage. Search is one of the highest-converting features in e-commerce — its absence forces customers to browse by category only.",
+          "howToVerify": "Open https://hamaramall.com/. Look for a search box. There is none.",
+          "whyItMatters": "Customers who know what they want use search; without search they leave for a competitor where they can.",
+          "techDetails": {
+            "suggestedFix": "Add a prominent search input in the header."
+          }
+        }
+      ],
+      "auditorErrors": []
+    },
+    {
+      "url": "https://hamaramall.com/deals",
+      "label": "Deals",
+      "slug": "2-deals",
+      "navOk": true,
+      "perf": {
+        "loadTime": 217.80000001192093,
+        "domContentLoaded": 217.30000001192093,
+        "fcp": 136,
+        "lcp": 916,
+        "cls": 0.41057330246913576,
+        "tbt": 263,
+        "longTasks": 1,
+        "transferKB": 387,
+        "resourceCount": 250
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/2-deals-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/2-deals-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/2-deals-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/2-deals-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "perf-cls-high",
+          "severity": "high",
+          "title": "Severe layout shift (CLS 0.41)",
+          "pageUrl": "https://hamaramall.com/deals",
+          "whatBroken": "As the page loads, content jumps around significantly (CLS 0.41, 4.1× the Google \"good\" threshold of 0.1). Customers misclick because elements move under their cursor/finger.",
+          "howToVerify": "Open https://hamaramall.com/deals. Watch the page during the first 2 seconds — content jumps as ads, images, or banners load in.",
+          "whyItMatters": "Layout shift causes mistaps. Mistapping \"Add to Cart\" while meaning to click \"View\" is a real and measurable conversion-loss path.",
+          "techDetails": {
+            "cls": 0.41057330246913576,
+            "suggestedFix": "Reserve space for images and ads (set width/height attributes). Avoid inserting content above existing content. Preload web fonts."
+          }
+        }
+      ],
+      "auditorErrors": []
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=fashion",
+      "label": "Fashion category",
+      "slug": "3-fashion-category",
+      "navOk": true,
+      "perf": {
+        "loadTime": 224.89999997615814,
+        "domContentLoaded": 224.30000001192093,
+        "fcp": 136,
+        "lcp": 880,
+        "cls": 1.5793303412208504,
+        "tbt": 54,
+        "longTasks": 2,
+        "transferKB": 681,
+        "resourceCount": 250
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/3-fashion-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/3-fashion-category-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/3-fashion-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/3-fashion-category-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "non-clickable-cta",
+          "severity": "high",
+          "title": "A banner / image looks clickable but does nothing",
+          "pageUrl": "https://hamaramall.com/categories?parent=fashion",
+          "whatBroken": "On this page, a banner image (Image) looks clickable — when you hover over it your cursor turns into a pointer (the universal \"I'm clickable\" signal). But clicking it does nothing: the URL doesn't change, no modal opens, nothing visibly happens. The customer sees a broken-feeling experience.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=fashion. Move your cursor over the large promotional element near the top of the page (alt: \"Image\"). The cursor turns into a pointer. Click. Nothing happens.",
+          "whyItMatters": "A hero/banner that doesn't click through is a wasted promotional placement and breaks customer trust. Customers expect prominent banners to take them to a sale, collection, or product.",
+          "screenshot": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/3-fashion-category-desktop-viewport.png",
+          "techDetails": {
+            "imgSrc": "https://cdn.nlincs.io/mall4all/1777008914271.webp",
+            "alt": "Image",
+            "suggestedFix": "Wrap the banner element in <a href=\"…\"> pointing to the destination, OR add an onclick handler that navigates programmatically. Currently the cursor:pointer style is set but no click handler is bound."
+          },
+          "meta": {
+            "bbox": {
+              "x": 80,
+              "y": 68,
+              "w": 1280,
+              "h": 375.453125
+            }
+          }
+        },
+        {
+          "kind": "perf-cls-high",
+          "severity": "high",
+          "title": "Severe layout shift (CLS 1.58)",
+          "pageUrl": "https://hamaramall.com/categories?parent=fashion",
+          "whatBroken": "As the page loads, content jumps around significantly (CLS 1.58, 15.8× the Google \"good\" threshold of 0.1). Customers misclick because elements move under their cursor/finger.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=fashion. Watch the page during the first 2 seconds — content jumps as ads, images, or banners load in.",
+          "whyItMatters": "Layout shift causes mistaps. Mistapping \"Add to Cart\" while meaning to click \"View\" is a real and measurable conversion-loss path.",
+          "techDetails": {
+            "cls": 1.5793303412208504,
+            "suggestedFix": "Reserve space for images and ads (set width/height attributes). Avoid inserting content above existing content. Preload web fonts."
+          }
+        },
+        {
+          "kind": "filters-missing",
+          "severity": "medium",
+          "title": "No filters or sort options on the category page",
+          "pageUrl": "https://hamaramall.com/categories?parent=fashion",
+          "whatBroken": "This category page has no visible way to filter (by price / brand / rating / size) or sort (by popularity / price). Customers must scroll through every product manually.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=fashion. Look for a left sidebar, top bar, or any filter chips. There are none.",
+          "whyItMatters": "Filters are the #1 conversion lever on category pages — Amazon, Flipkart, Myntra all surface them prominently. Without filters, browsing is exhausting.",
+          "techDetails": {
+            "suggestedFix": "Add filter sidebar (desktop) or top sticky bar (mobile) with at least: Price, Brand, Rating, Discount. Make filters URL-state aware."
+          }
+        }
+      ],
+      "auditorErrors": []
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=grocery",
+      "label": "Grocery category",
+      "slug": "4-grocery-category",
+      "navOk": true,
+      "perf": {
+        "loadTime": 253.29999995231628,
+        "domContentLoaded": 250.89999997615814,
+        "fcp": 204,
+        "lcp": 796,
+        "cls": 0.21321489197530866,
+        "tbt": 166,
+        "longTasks": 1,
+        "transferKB": 701,
+        "resourceCount": 250
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/4-grocery-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/4-grocery-category-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/4-grocery-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/4-grocery-category-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "perf-cls-medium",
+          "severity": "medium",
+          "title": "Visible layout shift (CLS 0.21)",
+          "pageUrl": "https://hamaramall.com/categories?parent=grocery",
+          "whatBroken": "The page jumps slightly as it loads (CLS 0.21, above Google's \"good\" threshold of 0.1). Customers may misclick.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=grocery. Watch the first 2 seconds — minor content jumps occur.",
+          "whyItMatters": "Layout shift is a Core Web Vital — affects search ranking and customer comfort.",
+          "techDetails": {
+            "cls": 0.21321489197530866,
+            "suggestedFix": "Audit the page for elements that load late (banners, ads, hero images) and reserve their space."
+          }
+        },
+        {
+          "kind": "filters-missing",
+          "severity": "medium",
+          "title": "No filters or sort options on the category page",
+          "pageUrl": "https://hamaramall.com/categories?parent=grocery",
+          "whatBroken": "This category page has no visible way to filter (by price / brand / rating / size) or sort (by popularity / price). Customers must scroll through every product manually.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=grocery. Look for a left sidebar, top bar, or any filter chips. There are none.",
+          "whyItMatters": "Filters are the #1 conversion lever on category pages — Amazon, Flipkart, Myntra all surface them prominently. Without filters, browsing is exhausting.",
+          "techDetails": {
+            "suggestedFix": "Add filter sidebar (desktop) or top sticky bar (mobile) with at least: Price, Brand, Rating, Discount. Make filters URL-state aware."
+          }
+        },
+        {
+          "kind": "cart-add-silent",
+          "severity": "high",
+          "title": "\"Add to Cart\" appears to do nothing",
+          "pageUrl": "https://hamaramall.com/products/SKU23FD3C61",
+          "whatBroken": "Clicked \"Add to Cart\" on the PDP. No confirmation toast, no modal, no cart-icon update, no navigation. From the customer's perspective, nothing happened — yet the item may or may not have been added.",
+          "howToVerify": "Open https://hamaramall.com/products/SKU23FD3C61. Click \"Add to Cart\". Watch the page. There is no visible confirmation.",
+          "whyItMatters": "Silent Add-to-Cart leaves the customer unsure if the action worked. They may click again (duplicate item) or abandon.",
+          "techDetails": {
+            "suggestedFix": "Show a toast/snackbar confirmation, or update the cart-icon count visibly, or briefly highlight the item in the corner cart preview."
+          }
+        },
+        {
+          "kind": "cart-no-checkout-cta",
+          "severity": "high",
+          "title": "Cart page has no visible \"Proceed to checkout\" CTA",
+          "pageUrl": "https://hamaramall.com/cart",
+          "whatBroken": "The cart page contains items but we could not find a \"Proceed to checkout\" or \"Place order\" button. The customer reached the cart but cannot move forward.",
+          "howToVerify": "Open /cart with items in it. Look for a checkout button. None is visible.",
+          "whyItMatters": "Checkout is the next step. Missing the CTA halts the purchase flow.",
+          "techDetails": {
+            "suggestedFix": "Surface a primary \"Proceed to Checkout\" button at the bottom of the cart and on a sticky footer."
+          }
+        }
+      ],
+      "auditorErrors": []
+    },
+    {
+      "url": "https://hamaramall.com/categories?parent=electronics",
+      "label": "Electronics category",
+      "slug": "5-electronics-category",
+      "navOk": true,
+      "perf": {
+        "loadTime": 236.10000002384186,
+        "domContentLoaded": 235.80000001192093,
+        "fcp": 156,
+        "lcp": 772,
+        "cls": 0.49051325445816185,
+        "tbt": 41,
+        "longTasks": 1,
+        "transferKB": 236,
+        "resourceCount": 247
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/5-electronics-category-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/5-electronics-category-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/5-electronics-category-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/5-electronics-category-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "perf-cls-high",
+          "severity": "high",
+          "title": "Severe layout shift (CLS 0.49)",
+          "pageUrl": "https://hamaramall.com/categories?parent=electronics",
+          "whatBroken": "As the page loads, content jumps around significantly (CLS 0.49, 4.9× the Google \"good\" threshold of 0.1). Customers misclick because elements move under their cursor/finger.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=electronics. Watch the page during the first 2 seconds — content jumps as ads, images, or banners load in.",
+          "whyItMatters": "Layout shift causes mistaps. Mistapping \"Add to Cart\" while meaning to click \"View\" is a real and measurable conversion-loss path.",
+          "techDetails": {
+            "cls": 0.49051325445816185,
+            "suggestedFix": "Reserve space for images and ads (set width/height attributes). Avoid inserting content above existing content. Preload web fonts."
+          }
+        },
+        {
+          "kind": "filters-missing",
+          "severity": "medium",
+          "title": "No filters or sort options on the category page",
+          "pageUrl": "https://hamaramall.com/categories?parent=electronics",
+          "whatBroken": "This category page has no visible way to filter (by price / brand / rating / size) or sort (by popularity / price). Customers must scroll through every product manually.",
+          "howToVerify": "Open https://hamaramall.com/categories?parent=electronics. Look for a left sidebar, top bar, or any filter chips. There are none.",
+          "whyItMatters": "Filters are the #1 conversion lever on category pages — Amazon, Flipkart, Myntra all surface them prominently. Without filters, browsing is exhausting.",
+          "techDetails": {
+            "suggestedFix": "Add filter sidebar (desktop) or top sticky bar (mobile) with at least: Price, Brand, Rating, Discount. Make filters URL-state aware."
+          }
+        }
+      ],
+      "auditorErrors": []
+    },
+    {
+      "url": "https://hamaramall.com/products/SKU23FD3C61",
+      "label": "PDP (/categories?parent=grocery)",
+      "slug": "6-pdp-grocery",
+      "navOk": true,
+      "perf": {
+        "loadTime": 2015.2999999523163,
+        "domContentLoaded": 1514.0999999642372,
+        "fcp": 1420,
+        "lcp": 1452,
+        "cls": 0.12393457500107166,
+        "tbt": 0,
+        "longTasks": 0,
+        "transferKB": 108,
+        "resourceCount": 144
+      },
+      "throttled": false,
+      "screenshots": {
+        "desktop": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/6-pdp-grocery-desktop-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/6-pdp-grocery-desktop-viewport.png"
+        },
+        "mobile": {
+          "full": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/6-pdp-grocery-mobile-full.png",
+          "viewport": "/Users/sumitkumar_1/Projects/ondc-buyer-app-auditor/v3/output/hamara-mall-20260505-224316/screenshots/6-pdp-grocery-mobile-viewport.png"
+        }
+      },
+      "findings": [
+        {
+          "kind": "missing-product-schema",
+          "severity": "medium",
+          "title": "Product structured data missing on PDP",
+          "pageUrl": "https://hamaramall.com/products/SKU23FD3C61",
+          "whatBroken": "The product detail page does not include Product structured data (JSON-LD with @type \"Product\"). Without it, Google search results show a plain text snippet instead of rich product info (price, rating, availability).",
+          "howToVerify": "Use Google's Rich Results Test: paste https://hamaramall.com/products/SKU23FD3C61. The tool will say \"No items detected\" or similar.",
+          "whyItMatters": "Rich snippets in Google search increase CTR by 20-40% on product pages. Marketplaces without them lose organic traffic to competitors who have them.",
+          "techDetails": {
+            "found": [
+              "BreadcrumbList"
+            ],
+            "suggestedFix": "Add a JSON-LD <script type=\"application/ld+json\"> with @type:\"Product\" including name, image, sku, offers (price, currency, availability), aggregateRating."
+          }
+        },
+        {
+          "kind": "perf-cls-medium",
+          "severity": "medium",
+          "title": "Visible layout shift (CLS 0.12)",
+          "pageUrl": "https://hamaramall.com/products/SKU23FD3C61",
+          "whatBroken": "The page jumps slightly as it loads (CLS 0.12, above Google's \"good\" threshold of 0.1). Customers may misclick.",
+          "howToVerify": "Open https://hamaramall.com/products/SKU23FD3C61. Watch the first 2 seconds — minor content jumps occur.",
+          "whyItMatters": "Layout shift is a Core Web Vital — affects search ranking and customer comfort.",
+          "techDetails": {
+            "cls": 0.12393457500107166,
+            "suggestedFix": "Audit the page for elements that load late (banners, ads, hero images) and reserve their space."
+          }
+        }
+      ],
+      "auditorErrors": []
+    }
+  ],
+  "siteWideFindings": [
+    {
+      "kind": "robots-missing",
+      "severity": "low",
+      "title": "robots.txt is missing or returns an error",
+      "pageUrl": "https://hamaramall.com/robots.txt",
+      "whatBroken": "The site's robots.txt file is missing (HTTP 404). Search engines use this file to know which pages they're allowed to index.",
+      "howToVerify": "Open https://hamaramall.com/robots.txt in a browser. The page should show plain text (a robots policy). Currently it returns an error.",
+      "whyItMatters": "Without robots.txt, search engines index everything by default — usually fine for marketplaces, but worth being intentional about.",
+      "techDetails": {
+        "url": "https://hamaramall.com/robots.txt",
+        "status": 404,
+        "suggestedFix": "Add a robots.txt file at the site root with explicit Allow/Disallow rules."
+      }
+    },
+    {
+      "kind": "sitemap-missing",
+      "severity": "low",
+      "title": "sitemap.xml is missing",
+      "pageUrl": "https://hamaramall.com/sitemap.xml",
+      "whatBroken": "The site's sitemap.xml is missing (HTTP 404). Sitemaps help search engines discover all pages.",
+      "howToVerify": "Open https://hamaramall.com/sitemap.xml in a browser. The page should be an XML index of URLs. Currently it returns an error.",
+      "whyItMatters": "Missing sitemap means search engines may take longer to discover new pages (new product listings, new categories).",
+      "techDetails": {
+        "url": "https://hamaramall.com/sitemap.xml",
+        "status": 404,
+        "suggestedFix": "Generate a sitemap.xml from the catalog and serve it from the site root. Reference it in robots.txt with \"Sitemap: …\"."
+      }
+    },
+    {
+      "kind": "notfound-dead-end",
+      "severity": "medium",
+      "title": "404 page has no recovery options",
+      "pageUrl": "https://hamaramall.com/this-page-does-not-exist-12345",
+      "whatBroken": "The 404 page shows a \"page not found\" message, but offers no way forward — no search bar, no category links, no popular products. The customer is stranded.",
+      "howToVerify": "Open https://hamaramall.com/this-page-does-not-exist-12345. Page says \"404\" but offers no path to recover.",
+      "whyItMatters": "A good 404 page recovers the customer; a bad one loses them. Industry standard is search + top categories + trending products on every 404.",
+      "techDetails": {
+        "suggestedFix": "Update the 404 template to include: search box, links to top 6 categories, \"Trending products\" rail."
+      }
+    }
+  ]
+}
